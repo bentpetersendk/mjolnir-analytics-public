@@ -1,6 +1,6 @@
 {
   "schema_version": "analytics-v1",
-  "generated_at": "2026-11-28T00:29:45Z",
+  "generated_at": "2026-11-29T02:31:16Z",
   "all_time_summary": {
     "jobs": 5271,
     "completed_jobs": 2004,
@@ -118,42 +118,42 @@
       "leaf_index_components": []
     },
     "180d": {
-      "jobs": 20,
-      "completed_jobs": 20,
+      "jobs": 1,
+      "completed_jobs": 1,
       "failed_jobs": 0,
-      "cpu_hours_allocated": 8.28,
-      "measured_cpu_hours": 1.823611,
-      "avg_cpu_efficiency": 0.221645,
-      "jobs_with_measured_cpu": 20,
-      "requested_mem_gb_hours": 22.133333,
-      "measured_mem_gb_max_sum": 0.149959,
-      "avg_memory_efficiency": 0.000929,
-      "jobs_with_measured_memory": 20,
-      "estimated_cost_dkk": 0.598578,
-      "underutilized_cost_dkk": 0.490744,
+      "cpu_hours_allocated": 0.928889,
+      "measured_cpu_hours": 0.164722,
+      "avg_cpu_efficiency": 0.177333,
+      "jobs_with_measured_cpu": 1,
+      "requested_mem_gb_hours": 7.431111,
+      "measured_mem_gb_max_sum": 0.001695,
+      "avg_memory_efficiency": 5.3e-05,
+      "jobs_with_measured_memory": 1,
+      "estimated_cost_dkk": 0.120756,
+      "underutilized_cost_dkk": 0.120749,
       "gpu_hours": 0.0,
-      "cpu_cost_dkk": 0.5382,
-      "mem_cost_dkk": 0.359667,
+      "cpu_cost_dkk": 0.060378,
+      "mem_cost_dkk": 0.120756,
       "gpu_cost_dkk": 0.0,
-      "cost_bearer": "cpu",
-      "cost_bearer_cost_dkk": 0.5382,
-      "cost_bearer_efficiency": 0.221645,
-      "cost_bearer_waste_dkk": 0.490744,
-      "leaf_index": 13,
+      "cost_bearer": "memory",
+      "cost_bearer_cost_dkk": 0.120756,
+      "cost_bearer_efficiency": 5.3e-05,
+      "cost_bearer_waste_dkk": 0.120749,
+      "leaf_index": 11,
       "leaf_index_components": [
         {
           "id": "cpu",
           "label": "CPU efficiency",
-          "value": 0.2216,
+          "value": 0.1773,
           "weight": 0.6,
-          "contribution": 0.133
+          "contribution": 0.1064
         },
         {
           "id": "memory",
           "label": "Memory efficiency",
-          "value": 0.0009,
+          "value": 0.0001,
           "weight": 0.4,
-          "contribution": 0.0004
+          "contribution": 0.0
         }
       ]
     }
@@ -2110,30 +2110,7 @@
       "measured_mem_gb_max_sum": 0.0016946792602539062
     }
   ],
-  "recommendations": [
-    {
-      "type": "cpu_efficiency",
-      "severity": "high",
-      "title": "Low measured CPU utilization",
-      "suggestion": "Review CPU requests for recent jobs and reduce cores where wall time is not improving.",
-      "confidence": "medium",
-      "evidence": {
-        "avg_cpu_efficiency": 0.221645,
-        "jobs_with_measured_cpu": 20
-      }
-    },
-    {
-      "type": "memory_efficiency",
-      "severity": "medium",
-      "title": "Requested memory is much higher than MaxRSS",
-      "suggestion": "Use observed MaxRSS as a guide for smaller future memory requests, leaving a safety margin.",
-      "confidence": "medium",
-      "evidence": {
-        "avg_memory_efficiency": 0.000929,
-        "jobs_with_measured_memory": 20
-      }
-    }
-  ],
+  "recommendations": [],
   "top_inefficient_jobs": [
     {
       "report_date": "2026-04-10",
@@ -2329,32 +2306,32 @@
   "leaf": {
     "version": "2.0",
     "window_days": 180,
-    "leaf_index": 13,
+    "leaf_index": 11,
     "leaf_index_components": [
       {
         "id": "cpu",
         "label": "CPU efficiency",
-        "value": 0.2216,
+        "value": 0.1773,
         "weight": 0.6,
-        "contribution": 0.133
+        "contribution": 0.1064
       },
       {
         "id": "memory",
         "label": "Memory efficiency",
-        "value": 0.0009,
+        "value": 0.0001,
         "weight": 0.4,
-        "contribution": 0.0004
+        "contribution": 0.0
       }
     ],
     "confidence": "low",
     "measurement_coverage": {
-      "jobs_measured": 20,
+      "jobs_measured": 1,
       "jobs_excluded": 0,
       "jobs_measured_pct": 100.0,
-      "cpu_hours_measured_pct": 22.02,
-      "memory_measured_pct": 0.68
+      "cpu_hours_measured_pct": 17.73,
+      "memory_measured_pct": 0.02
     },
-    "percentile": 47.7
+    "percentile": 44.1
   },
   "public_user_id": "usr_032d2870fb28",
   "display_pseudonym": "Granite Beacon",
