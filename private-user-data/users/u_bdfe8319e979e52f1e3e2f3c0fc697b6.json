@@ -1,6 +1,6 @@
 {
   "schema_version": "analytics-v1",
-  "generated_at": "2026-11-29T02:31:01Z",
+  "generated_at": "2026-11-30T00:42:49Z",
   "all_time_summary": {
     "jobs": 3779,
     "completed_jobs": 2275,
@@ -43,28 +43,28 @@
   },
   "rolling_summaries": {
     "7d": {
-      "jobs": 103,
-      "completed_jobs": 58,
-      "failed_jobs": 45,
-      "cpu_hours_allocated": 2023.942222,
-      "measured_cpu_hours": 383.486111,
-      "avg_cpu_efficiency": 0.113294,
-      "jobs_with_measured_cpu": 84,
-      "requested_mem_gb_hours": 14454.713333,
-      "measured_mem_gb_max_sum": 558.241316,
-      "avg_memory_efficiency": 0.113931,
-      "jobs_with_measured_memory": 86,
-      "estimated_cost_dkk": 1042.063967,
-      "underutilized_cost_dkk": 213.999213,
-      "gpu_hours": 62.018611,
-      "cpu_cost_dkk": 131.556244,
-      "mem_cost_dkk": 234.889092,
-      "gpu_cost_dkk": 806.241944,
+      "jobs": 44,
+      "completed_jobs": 25,
+      "failed_jobs": 19,
+      "cpu_hours_allocated": 1804.484444,
+      "measured_cpu_hours": 369.351111,
+      "avg_cpu_efficiency": 0.113255,
+      "jobs_with_measured_cpu": 30,
+      "requested_mem_gb_hours": 13596.615556,
+      "measured_mem_gb_max_sum": 383.512898,
+      "avg_memory_efficiency": 0.185844,
+      "jobs_with_measured_memory": 29,
+      "estimated_cost_dkk": 871.708933,
+      "underutilized_cost_dkk": 200.653232,
+      "gpu_hours": 50.011667,
+      "cpu_cost_dkk": 117.291489,
+      "mem_cost_dkk": 220.945003,
+      "gpu_cost_dkk": 650.151667,
       "cost_bearer": "memory",
-      "cost_bearer_cost_dkk": 234.889092,
-      "cost_bearer_efficiency": 0.113931,
-      "cost_bearer_waste_dkk": 213.999213,
-      "leaf_index": 11,
+      "cost_bearer_cost_dkk": 220.945003,
+      "cost_bearer_efficiency": 0.185844,
+      "cost_bearer_waste_dkk": 200.653232,
+      "leaf_index": 14,
       "leaf_index_components": [
         {
           "id": "cpu",
@@ -76,9 +76,9 @@
         {
           "id": "memory",
           "label": "Memory efficiency",
-          "value": 0.1139,
+          "value": 0.1858,
           "weight": 0.4,
-          "contribution": 0.0456
+          "contribution": 0.0743
         }
       ]
     },
@@ -163,40 +163,40 @@
       ]
     },
     "180d": {
-      "jobs": 1520,
+      "jobs": 1519,
       "completed_jobs": 1094,
-      "failed_jobs": 426,
-      "cpu_hours_allocated": 39364.130833,
-      "measured_cpu_hours": 21065.203611,
-      "avg_cpu_efficiency": 0.538092,
-      "jobs_with_measured_cpu": 1368,
-      "requested_mem_gb_hours": 230689.250556,
-      "measured_mem_gb_max_sum": 8807.900064,
-      "avg_memory_efficiency": 0.115527,
-      "jobs_with_measured_memory": 1407,
-      "estimated_cost_dkk": 9034.372628,
-      "underutilized_cost_dkk": 2135.614476,
+      "failed_jobs": 425,
+      "cpu_hours_allocated": 39363.625833,
+      "measured_cpu_hours": 21065.202778,
+      "avg_cpu_efficiency": 0.538485,
+      "jobs_with_measured_cpu": 1367,
+      "requested_mem_gb_hours": 230688.745556,
+      "measured_mem_gb_max_sum": 8807.872806,
+      "avg_memory_efficiency": 0.115589,
+      "jobs_with_measured_memory": 1406,
+      "estimated_cost_dkk": 9034.339803,
+      "underutilized_cost_dkk": 2135.581705,
       "gpu_hours": 389.286667,
-      "cpu_cost_dkk": 2558.668504,
-      "mem_cost_dkk": 3748.700322,
+      "cpu_cost_dkk": 2558.635679,
+      "mem_cost_dkk": 3748.692115,
       "gpu_cost_dkk": 5060.726667,
       "cost_bearer": "memory",
-      "cost_bearer_cost_dkk": 3748.700322,
-      "cost_bearer_efficiency": 0.115527,
-      "cost_bearer_waste_dkk": 2135.614476,
+      "cost_bearer_cost_dkk": 3748.692115,
+      "cost_bearer_efficiency": 0.115589,
+      "cost_bearer_waste_dkk": 2135.581705,
       "leaf_index": 37,
       "leaf_index_components": [
         {
           "id": "cpu",
           "label": "CPU efficiency",
-          "value": 0.5381,
+          "value": 0.5385,
           "weight": 0.6,
-          "contribution": 0.3229
+          "contribution": 0.3231
         },
         {
           "id": "memory",
           "label": "Memory efficiency",
-          "value": 0.1155,
+          "value": 0.1156,
           "weight": 0.4,
           "contribution": 0.0462
         }
@@ -4788,8 +4788,8 @@
       "suggestion": "Use observed MaxRSS as a guide for smaller future memory requests, leaving a safety margin.",
       "confidence": "medium",
       "evidence": {
-        "avg_memory_efficiency": 0.115527,
-        "jobs_with_measured_memory": 1407
+        "avg_memory_efficiency": 0.115589,
+        "jobs_with_measured_memory": 1406
       }
     }
   ],
@@ -4993,37 +4993,37 @@
       {
         "id": "cpu",
         "label": "CPU efficiency",
-        "value": 0.5381,
+        "value": 0.5385,
         "weight": 0.6,
-        "contribution": 0.3229
+        "contribution": 0.3231
       },
       {
         "id": "memory",
         "label": "Memory efficiency",
-        "value": 0.1155,
+        "value": 0.1156,
         "weight": 0.4,
         "contribution": 0.0462
       }
     ],
     "confidence": "low",
     "measurement_coverage": {
-      "jobs_measured": 1407,
+      "jobs_measured": 1406,
       "jobs_excluded": 113,
-      "jobs_measured_pct": 92.57,
+      "jobs_measured_pct": 92.56,
       "cpu_hours_measured_pct": 53.51,
       "memory_measured_pct": 3.82
     },
-    "percentile": 85.5
+    "percentile": 84.8
   },
   "public_user_id": "usr_c1a8929bcdab",
   "display_pseudonym": "Scarlet Talon",
   "personal_route_token": "u_bdfe8319e979e52f1e3e2f3c0fc697b6",
   "username": "jsv736",
   "percentile_position": {
-    "overall": 78.4,
-    "cpu": 87.9,
-    "memory": 70.5,
-    "savings": 76.8
+    "overall": 78.6,
+    "cpu": 88.5,
+    "memory": 69.8,
+    "savings": 77.5
   },
   "peer_comparisons": [
     {
@@ -5038,7 +5038,7 @@
       "avg_cpu_efficiency": 0.10625177148948209,
       "avg_memory_efficiency": 0.006970893499066354,
       "underutilized_cost_dkk": 121.95448996882637,
-      "percentile_position": 52.2
+      "percentile_position": 51.4
     },
     {
       "display_pseudonym": "Sapphire Falcon",
