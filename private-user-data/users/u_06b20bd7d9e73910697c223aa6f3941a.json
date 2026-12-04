@@ -1,6 +1,6 @@
 {
   "schema_version": "analytics-v1",
-  "generated_at": "2026-12-03T00:21:33Z",
+  "generated_at": "2026-12-04T00:27:09Z",
   "all_time_summary": {
     "jobs": 164,
     "completed_jobs": 113,
@@ -118,42 +118,42 @@
       "leaf_index_components": []
     },
     "180d": {
-      "jobs": 128,
-      "completed_jobs": 96,
-      "failed_jobs": 32,
-      "cpu_hours_allocated": 62.493889,
-      "measured_cpu_hours": 7.3375,
-      "avg_cpu_efficiency": 0.05121,
-      "jobs_with_measured_cpu": 122,
-      "requested_mem_gb_hours": 124.987778,
-      "measured_mem_gb_max_sum": 42.425731,
-      "avg_memory_efficiency": 0.031214,
-      "jobs_with_measured_memory": 122,
-      "estimated_cost_dkk": 4.062103,
-      "underutilized_cost_dkk": 3.585165,
+      "jobs": 28,
+      "completed_jobs": 16,
+      "failed_jobs": 12,
+      "cpu_hours_allocated": 56.896667,
+      "measured_cpu_hours": 7.141667,
+      "avg_cpu_efficiency": 0.127663,
+      "jobs_with_measured_cpu": 27,
+      "requested_mem_gb_hours": 113.793333,
+      "measured_mem_gb_max_sum": 26.067763,
+      "avg_memory_efficiency": 0.080458,
+      "jobs_with_measured_memory": 27,
+      "estimated_cost_dkk": 3.698283,
+      "underutilized_cost_dkk": 3.234075,
       "gpu_hours": 0.0,
-      "cpu_cost_dkk": 4.062103,
-      "mem_cost_dkk": 2.031051,
+      "cpu_cost_dkk": 3.698283,
+      "mem_cost_dkk": 1.849142,
       "gpu_cost_dkk": 0.0,
       "cost_bearer": "cpu",
-      "cost_bearer_cost_dkk": 4.062103,
-      "cost_bearer_efficiency": 0.05121,
-      "cost_bearer_waste_dkk": 3.585165,
-      "leaf_index": 4,
+      "cost_bearer_cost_dkk": 3.698283,
+      "cost_bearer_efficiency": 0.127663,
+      "cost_bearer_waste_dkk": 3.234075,
+      "leaf_index": 11,
       "leaf_index_components": [
         {
           "id": "cpu",
           "label": "CPU efficiency",
-          "value": 0.0512,
+          "value": 0.1277,
           "weight": 0.6,
-          "contribution": 0.0307
+          "contribution": 0.0766
         },
         {
           "id": "memory",
           "label": "Memory efficiency",
-          "value": 0.0312,
+          "value": 0.0805,
           "weight": 0.4,
-          "contribution": 0.0125
+          "contribution": 0.0322
         }
       ]
     }
@@ -228,8 +228,8 @@
       "suggestion": "Review CPU requests for recent jobs and reduce cores where wall time is not improving.",
       "confidence": "medium",
       "evidence": {
-        "avg_cpu_efficiency": 0.05121,
-        "jobs_with_measured_cpu": 122
+        "avg_cpu_efficiency": 0.127663,
+        "jobs_with_measured_cpu": 27
       }
     },
     {
@@ -239,8 +239,8 @@
       "suggestion": "Use observed MaxRSS as a guide for smaller future memory requests, leaving a safety margin.",
       "confidence": "medium",
       "evidence": {
-        "avg_memory_efficiency": 0.031214,
-        "jobs_with_measured_memory": 122
+        "avg_memory_efficiency": 0.080458,
+        "jobs_with_measured_memory": 27
       }
     }
   ],
@@ -439,32 +439,32 @@
   "leaf": {
     "version": "2.0",
     "window_days": 180,
-    "leaf_index": 4,
+    "leaf_index": 11,
     "leaf_index_components": [
       {
         "id": "cpu",
         "label": "CPU efficiency",
-        "value": 0.0512,
+        "value": 0.1277,
         "weight": 0.6,
-        "contribution": 0.0307
+        "contribution": 0.0766
       },
       {
         "id": "memory",
         "label": "Memory efficiency",
-        "value": 0.0312,
+        "value": 0.0805,
         "weight": 0.4,
-        "contribution": 0.0125
+        "contribution": 0.0322
       }
     ],
     "confidence": "low",
     "measurement_coverage": {
-      "jobs_measured": 122,
-      "jobs_excluded": 6,
-      "jobs_measured_pct": 95.31,
-      "cpu_hours_measured_pct": 11.74,
-      "memory_measured_pct": 33.94
+      "jobs_measured": 27,
+      "jobs_excluded": 1,
+      "jobs_measured_pct": 96.43,
+      "cpu_hours_measured_pct": 12.55,
+      "memory_measured_pct": 22.91
     },
-    "percentile": 22.4
+    "percentile": 45.4
   },
   "public_user_id": "usr_d2149bd3d4b1",
   "display_pseudonym": "Solar Otter",
