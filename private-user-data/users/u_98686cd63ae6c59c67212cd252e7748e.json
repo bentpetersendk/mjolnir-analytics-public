@@ -1,6 +1,6 @@
 {
   "schema_version": "analytics-v1",
-  "generated_at": "2026-12-13T00:25:03Z",
+  "generated_at": "2026-12-14T02:27:47Z",
   "all_time_summary": {
     "jobs": 1550,
     "completed_jobs": 985,
@@ -163,42 +163,42 @@
       ]
     },
     "180d": {
-      "jobs": 464,
-      "completed_jobs": 262,
+      "jobs": 463,
+      "completed_jobs": 261,
       "failed_jobs": 202,
-      "cpu_hours_allocated": 3815.884722,
+      "cpu_hours_allocated": 3815.881667,
       "measured_cpu_hours": 948.484444,
-      "avg_cpu_efficiency": 0.145894,
-      "jobs_with_measured_cpu": 429,
-      "requested_mem_gb_hours": 13163.970833,
-      "measured_mem_gb_max_sum": 742.482596,
-      "avg_memory_efficiency": 0.095374,
-      "jobs_with_measured_memory": 458,
-      "estimated_cost_dkk": 305.216582,
-      "underutilized_cost_dkk": 257.259152,
+      "avg_cpu_efficiency": 0.146235,
+      "jobs_with_measured_cpu": 428,
+      "requested_mem_gb_hours": 13163.967778,
+      "measured_mem_gb_max_sum": 742.481781,
+      "avg_memory_efficiency": 0.09558,
+      "jobs_with_measured_memory": 457,
+      "estimated_cost_dkk": 305.216383,
+      "underutilized_cost_dkk": 257.258954,
       "gpu_hours": 0.0,
-      "cpu_cost_dkk": 248.032507,
-      "mem_cost_dkk": 213.914526,
+      "cpu_cost_dkk": 248.032308,
+      "mem_cost_dkk": 213.914476,
       "gpu_cost_dkk": 0.0,
       "cost_bearer": "cpu",
-      "cost_bearer_cost_dkk": 248.032507,
-      "cost_bearer_efficiency": 0.145894,
-      "cost_bearer_waste_dkk": 257.259152,
+      "cost_bearer_cost_dkk": 248.032308,
+      "cost_bearer_efficiency": 0.146235,
+      "cost_bearer_waste_dkk": 257.258954,
       "leaf_index": 13,
       "leaf_index_components": [
         {
           "id": "cpu",
           "label": "CPU efficiency",
-          "value": 0.1459,
+          "value": 0.1462,
           "weight": 0.6,
-          "contribution": 0.0875
+          "contribution": 0.0877
         },
         {
           "id": "memory",
           "label": "Memory efficiency",
-          "value": 0.0954,
+          "value": 0.0956,
           "weight": 0.4,
-          "contribution": 0.0381
+          "contribution": 0.0382
         }
       ]
     }
@@ -3063,8 +3063,8 @@
       "suggestion": "Review CPU requests for recent jobs and reduce cores where wall time is not improving.",
       "confidence": "medium",
       "evidence": {
-        "avg_cpu_efficiency": 0.145894,
-        "jobs_with_measured_cpu": 429
+        "avg_cpu_efficiency": 0.146235,
+        "jobs_with_measured_cpu": 428
       }
     },
     {
@@ -3074,8 +3074,8 @@
       "suggestion": "Use observed MaxRSS as a guide for smaller future memory requests, leaving a safety margin.",
       "confidence": "medium",
       "evidence": {
-        "avg_memory_efficiency": 0.095374,
-        "jobs_with_measured_memory": 458
+        "avg_memory_efficiency": 0.09558,
+        "jobs_with_measured_memory": 457
       }
     }
   ],
@@ -3279,27 +3279,27 @@
       {
         "id": "cpu",
         "label": "CPU efficiency",
-        "value": 0.1459,
+        "value": 0.1462,
         "weight": 0.6,
-        "contribution": 0.0875
+        "contribution": 0.0877
       },
       {
         "id": "memory",
         "label": "Memory efficiency",
-        "value": 0.0954,
+        "value": 0.0956,
         "weight": 0.4,
-        "contribution": 0.0381
+        "contribution": 0.0382
       }
     ],
     "confidence": "low",
     "measurement_coverage": {
-      "jobs_measured": 458,
+      "jobs_measured": 457,
       "jobs_excluded": 6,
-      "jobs_measured_pct": 98.71,
+      "jobs_measured_pct": 98.7,
       "cpu_hours_measured_pct": 24.86,
       "memory_measured_pct": 5.64
     },
-    "percentile": 48.7
+    "percentile": 49.3
   },
   "public_user_id": "usr_5810e614ef4b",
   "display_pseudonym": "Silver Talon",
@@ -3317,7 +3317,7 @@
       "avg_cpu_efficiency": 0.323775435020038,
       "avg_memory_efficiency": 0.14923537510876372,
       "underutilized_cost_dkk": 382.07478295946663,
-      "percentile_position": 62.6
+      "percentile_position": 61.8
     },
     {
       "display_pseudonym": "Copper Summit",
