@@ -1,6 +1,6 @@
 {
   "schema_version": "analytics-v1",
-  "generated_at": "2026-12-14T02:27:59Z",
+  "generated_at": "2026-12-18T00:17:41Z",
   "all_time_summary": {
     "jobs": 398,
     "completed_jobs": 304,
@@ -68,6 +68,46 @@
       "leaf_index_components": []
     },
     "30d": {
+      "jobs": 58,
+      "completed_jobs": 44,
+      "failed_jobs": 14,
+      "cpu_hours_allocated": 2432.587222,
+      "measured_cpu_hours": 306.160278,
+      "avg_cpu_efficiency": 0.156977,
+      "jobs_with_measured_cpu": 46,
+      "requested_mem_gb_hours": 5596.814444,
+      "measured_mem_gb_max_sum": 5.993617,
+      "avg_memory_efficiency": 0.006959,
+      "jobs_with_measured_memory": 46,
+      "estimated_cost_dkk": 166.044269,
+      "underutilized_cost_dkk": 149.576798,
+      "gpu_hours": 0.0,
+      "cpu_cost_dkk": 158.118169,
+      "mem_cost_dkk": 90.948235,
+      "gpu_cost_dkk": 0.0,
+      "cost_bearer": "cpu",
+      "cost_bearer_cost_dkk": 158.118169,
+      "cost_bearer_efficiency": 0.156977,
+      "cost_bearer_waste_dkk": 149.576798,
+      "leaf_index": 10,
+      "leaf_index_components": [
+        {
+          "id": "cpu",
+          "label": "CPU efficiency",
+          "value": 0.157,
+          "weight": 0.6,
+          "contribution": 0.0942
+        },
+        {
+          "id": "memory",
+          "label": "Memory efficiency",
+          "value": 0.007,
+          "weight": 0.4,
+          "contribution": 0.0028
+        }
+      ]
+    },
+    "90d": {
       "jobs": 78,
       "completed_jobs": 64,
       "failed_jobs": 14,
@@ -104,46 +144,6 @@
           "value": 0.0061,
           "weight": 0.4,
           "contribution": 0.0025
-        }
-      ]
-    },
-    "90d": {
-      "jobs": 108,
-      "completed_jobs": 74,
-      "failed_jobs": 34,
-      "cpu_hours_allocated": 3767.756944,
-      "measured_cpu_hours": 423.025,
-      "avg_cpu_efficiency": 0.108903,
-      "jobs_with_measured_cpu": 85,
-      "requested_mem_gb_hours": 16278.170556,
-      "measured_mem_gb_max_sum": 9.941212,
-      "avg_memory_efficiency": 0.004912,
-      "jobs_with_measured_memory": 86,
-      "estimated_cost_dkk": 339.616315,
-      "underutilized_cost_dkk": 322.640886,
-      "gpu_hours": 0.0,
-      "cpu_cost_dkk": 244.904201,
-      "mem_cost_dkk": 264.520272,
-      "gpu_cost_dkk": 0.0,
-      "cost_bearer": "memory",
-      "cost_bearer_cost_dkk": 264.520272,
-      "cost_bearer_efficiency": 0.004912,
-      "cost_bearer_waste_dkk": 322.640886,
-      "leaf_index": 7,
-      "leaf_index_components": [
-        {
-          "id": "cpu",
-          "label": "CPU efficiency",
-          "value": 0.1089,
-          "weight": 0.6,
-          "contribution": 0.0653
-        },
-        {
-          "id": "memory",
-          "label": "Memory efficiency",
-          "value": 0.0049,
-          "weight": 0.4,
-          "contribution": 0.002
         }
       ]
     },
@@ -959,39 +959,39 @@
       "cpu_hours_measured_pct": 11.23,
       "memory_measured_pct": 0.06
     },
-    "percentile": 23.7
+    "percentile": 23.2
   },
   "public_user_id": "usr_36fc70bc703b",
   "display_pseudonym": "Steel Raven",
   "personal_route_token": "u_e6e522a89072aeb8c9b21b14c9b24119",
   "username": "qhb778",
   "percentile_position": {
-    "overall": 29.5,
-    "cpu": 24.4,
-    "memory": 8.4,
-    "savings": 55.7
+    "overall": 32.3,
+    "cpu": 30.8,
+    "memory": 13.5,
+    "savings": 52.6
   },
   "peer_comparisons": [
     {
       "display_pseudonym": "Copper Comet",
-      "avg_cpu_efficiency": 0.12029955862666118,
-      "avg_memory_efficiency": 0.014428676322500843,
-      "underutilized_cost_dkk": 990.5196857242984,
-      "percentile_position": 73.3
+      "avg_cpu_efficiency": 0.9127322356990799,
+      "avg_memory_efficiency": 0.10086192619283856,
+      "underutilized_cost_dkk": 245.2378824443384,
+      "percentile_position": 54.1
     },
     {
       "display_pseudonym": "Coral Harbor",
       "avg_cpu_efficiency": 0.15458034649238128,
       "avg_memory_efficiency": 0.006334208713767334,
       "underutilized_cost_dkk": 20.392714909913153,
-      "percentile_position": 32.1
+      "percentile_position": 34.6
     },
     {
       "display_pseudonym": "Violet Harbor",
-      "avg_cpu_efficiency": 0.03782348902995884,
-      "avg_memory_efficiency": 0.005265334512069014,
-      "underutilized_cost_dkk": 5.939730763674778,
-      "percentile_position": 21.4
+      "avg_cpu_efficiency": 0.05939829219921069,
+      "avg_memory_efficiency": 0.0046730467412168224,
+      "underutilized_cost_dkk": 20.388608669884007,
+      "percentile_position": 33.8
     }
   ]
 }
