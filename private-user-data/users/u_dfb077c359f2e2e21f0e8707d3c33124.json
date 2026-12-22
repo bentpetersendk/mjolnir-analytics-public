@@ -1,6 +1,6 @@
 {
   "schema_version": "analytics-v1",
-  "generated_at": "2026-12-21T00:17:22Z",
+  "generated_at": "2026-12-22T00:16:38Z",
   "all_time_summary": {
     "jobs": 32700,
     "completed_jobs": 27258,
@@ -133,42 +133,42 @@
       ]
     },
     "180d": {
-      "jobs": 10749,
-      "completed_jobs": 9264,
-      "failed_jobs": 1485,
-      "cpu_hours_allocated": 133576.711944,
-      "measured_cpu_hours": 57740.068889,
-      "avg_cpu_efficiency": 0.716394,
-      "jobs_with_measured_cpu": 10325,
-      "requested_mem_gb_hours": 2097877.739278,
-      "measured_mem_gb_max_sum": 58455.500931,
-      "avg_memory_efficiency": 0.204501,
-      "jobs_with_measured_memory": 10341,
-      "estimated_cost_dkk": 34140.898224,
-      "underutilized_cost_dkk": 25818.862794,
+      "jobs": 10552,
+      "completed_jobs": 9068,
+      "failed_jobs": 1484,
+      "cpu_hours_allocated": 131412.800833,
+      "measured_cpu_hours": 57012.4525,
+      "avg_cpu_efficiency": 0.726758,
+      "jobs_with_measured_cpu": 10129,
+      "requested_mem_gb_hours": 2052925.828167,
+      "measured_mem_gb_max_sum": 54495.503534,
+      "avg_memory_efficiency": 0.206447,
+      "jobs_with_measured_memory": 10145,
+      "estimated_cost_dkk": 33410.429668,
+      "underutilized_cost_dkk": 25256.738301,
       "gpu_hours": 0.0,
-      "cpu_cost_dkk": 8682.486276,
-      "mem_cost_dkk": 34090.513263,
+      "cpu_cost_dkk": 8541.832054,
+      "mem_cost_dkk": 33360.044708,
       "gpu_cost_dkk": 0.0,
       "cost_bearer": "memory",
-      "cost_bearer_cost_dkk": 34090.513263,
-      "cost_bearer_efficiency": 0.204501,
-      "cost_bearer_waste_dkk": 25818.862794,
-      "leaf_index": 51,
+      "cost_bearer_cost_dkk": 33360.044708,
+      "cost_bearer_efficiency": 0.206447,
+      "cost_bearer_waste_dkk": 25256.738301,
+      "leaf_index": 52,
       "leaf_index_components": [
         {
           "id": "cpu",
           "label": "CPU efficiency",
-          "value": 0.7164,
+          "value": 0.7268,
           "weight": 0.6,
-          "contribution": 0.4298
+          "contribution": 0.4361
         },
         {
           "id": "memory",
           "label": "Memory efficiency",
-          "value": 0.2045,
+          "value": 0.2064,
           "weight": 0.4,
-          "contribution": 0.0818
+          "contribution": 0.0826
         }
       ]
     }
@@ -4023,8 +4023,8 @@
       "suggestion": "Use observed MaxRSS as a guide for smaller future memory requests, leaving a safety margin.",
       "confidence": "medium",
       "evidence": {
-        "avg_memory_efficiency": 0.204501,
-        "jobs_with_measured_memory": 10341
+        "avg_memory_efficiency": 0.206447,
+        "jobs_with_measured_memory": 10145
       }
     }
   ],
@@ -4223,30 +4223,30 @@
   "leaf": {
     "version": "2.0",
     "window_days": 180,
-    "leaf_index": 51,
+    "leaf_index": 52,
     "leaf_index_components": [
       {
         "id": "cpu",
         "label": "CPU efficiency",
-        "value": 0.7164,
+        "value": 0.7268,
         "weight": 0.6,
-        "contribution": 0.4298
+        "contribution": 0.4361
       },
       {
         "id": "memory",
         "label": "Memory efficiency",
-        "value": 0.2045,
+        "value": 0.2064,
         "weight": 0.4,
-        "contribution": 0.0818
+        "contribution": 0.0826
       }
     ],
     "confidence": "low",
     "measurement_coverage": {
-      "jobs_measured": 10341,
-      "jobs_excluded": 408,
-      "jobs_measured_pct": 96.2,
-      "cpu_hours_measured_pct": 43.23,
-      "memory_measured_pct": 2.79
+      "jobs_measured": 10145,
+      "jobs_excluded": 407,
+      "jobs_measured_pct": 96.14,
+      "cpu_hours_measured_pct": 43.38,
+      "memory_measured_pct": 2.65
     },
     "percentile": 94.9
   },
@@ -4255,10 +4255,10 @@
   "personal_route_token": "u_dfb077c359f2e2e21f0e8707d3c33124",
   "username": "qvw641",
   "percentile_position": {
-    "overall": 91.5,
-    "cpu": 95.5,
-    "memory": 85.1,
-    "savings": 94.0
+    "overall": 91.4,
+    "cpu": 95.6,
+    "memory": 85.2,
+    "savings": 93.3
   },
   "peer_comparisons": [
     {
@@ -4266,21 +4266,21 @@
       "avg_cpu_efficiency": 1.674428297129023,
       "avg_memory_efficiency": 0.07523589980343444,
       "underutilized_cost_dkk": 684.858256086478,
-      "percentile_position": 68.7
+      "percentile_position": 68.9
     },
     {
       "display_pseudonym": "White Meadow",
       "avg_cpu_efficiency": 0.4625538747367081,
       "avg_memory_efficiency": 0.0415212266974979,
       "underutilized_cost_dkk": 346.383269340826,
-      "percentile_position": 59.0
+      "percentile_position": 59.3
     },
     {
       "display_pseudonym": "Lunar Aster",
-      "avg_cpu_efficiency": 0.40294981297303417,
-      "avg_memory_efficiency": 0.26608287408318265,
-      "underutilized_cost_dkk": 951.7340056033283,
-      "percentile_position": 72.4
+      "avg_cpu_efficiency": 0.4030440782818596,
+      "avg_memory_efficiency": 0.26608735504986497,
+      "underutilized_cost_dkk": 986.3193968756979,
+      "percentile_position": 73.3
     }
   ]
 }
