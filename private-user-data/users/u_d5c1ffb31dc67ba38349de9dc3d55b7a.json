@@ -1,6 +1,6 @@
 {
   "schema_version": "analytics-v1",
-  "generated_at": "2026-12-25T00:15:25Z",
+  "generated_at": "2026-12-26T00:17:12Z",
   "all_time_summary": {
     "jobs": 2567,
     "completed_jobs": 1535,
@@ -118,42 +118,42 @@
       "leaf_index_components": []
     },
     "180d": {
-      "jobs": 10,
-      "completed_jobs": 2,
-      "failed_jobs": 8,
-      "cpu_hours_allocated": 293.994167,
-      "measured_cpu_hours": 30.129167,
-      "avg_cpu_efficiency": 0.081141,
-      "jobs_with_measured_cpu": 10,
-      "requested_mem_gb_hours": 2939.941667,
-      "measured_mem_gb_max_sum": 0.634559,
-      "avg_memory_efficiency": 0.001748,
-      "jobs_with_measured_memory": 10,
-      "estimated_cost_dkk": 47.774052,
-      "underutilized_cost_dkk": 47.58009,
+      "jobs": 5,
+      "completed_jobs": 1,
+      "failed_jobs": 4,
+      "cpu_hours_allocated": 260.309444,
+      "measured_cpu_hours": 27.378056,
+      "avg_cpu_efficiency": 0.062444,
+      "jobs_with_measured_cpu": 5,
+      "requested_mem_gb_hours": 2603.094444,
+      "measured_mem_gb_max_sum": 0.371055,
+      "avg_memory_efficiency": 0.002098,
+      "jobs_with_measured_memory": 5,
+      "estimated_cost_dkk": 42.300285,
+      "underutilized_cost_dkk": 42.12604,
       "gpu_hours": 0.0,
-      "cpu_cost_dkk": 19.109621,
-      "mem_cost_dkk": 47.774052,
+      "cpu_cost_dkk": 16.920114,
+      "mem_cost_dkk": 42.300285,
       "gpu_cost_dkk": 0.0,
       "cost_bearer": "memory",
-      "cost_bearer_cost_dkk": 47.774052,
-      "cost_bearer_efficiency": 0.001748,
-      "cost_bearer_waste_dkk": 47.58009,
-      "leaf_index": 5,
+      "cost_bearer_cost_dkk": 42.300285,
+      "cost_bearer_efficiency": 0.002098,
+      "cost_bearer_waste_dkk": 42.12604,
+      "leaf_index": 4,
       "leaf_index_components": [
         {
           "id": "cpu",
           "label": "CPU efficiency",
-          "value": 0.0811,
+          "value": 0.0624,
           "weight": 0.6,
-          "contribution": 0.0487
+          "contribution": 0.0375
         },
         {
           "id": "memory",
           "label": "Memory efficiency",
-          "value": 0.0017,
+          "value": 0.0021,
           "weight": 0.4,
-          "contribution": 0.0007
+          "contribution": 0.0008
         }
       ]
     }
@@ -2883,8 +2883,8 @@
       "suggestion": "Review CPU requests for recent jobs and reduce cores where wall time is not improving.",
       "confidence": "medium",
       "evidence": {
-        "avg_cpu_efficiency": 0.081141,
-        "jobs_with_measured_cpu": 10
+        "avg_cpu_efficiency": 0.062444,
+        "jobs_with_measured_cpu": 5
       }
     },
     {
@@ -2894,8 +2894,8 @@
       "suggestion": "Use observed MaxRSS as a guide for smaller future memory requests, leaving a safety margin.",
       "confidence": "medium",
       "evidence": {
-        "avg_memory_efficiency": 0.001748,
-        "jobs_with_measured_memory": 10
+        "avg_memory_efficiency": 0.002098,
+        "jobs_with_measured_memory": 5
       }
     }
   ],
@@ -3094,32 +3094,32 @@
   "leaf": {
     "version": "2.0",
     "window_days": 180,
-    "leaf_index": 5,
+    "leaf_index": 4,
     "leaf_index_components": [
       {
         "id": "cpu",
         "label": "CPU efficiency",
-        "value": 0.0811,
+        "value": 0.0624,
         "weight": 0.6,
-        "contribution": 0.0487
+        "contribution": 0.0375
       },
       {
         "id": "memory",
         "label": "Memory efficiency",
-        "value": 0.0017,
+        "value": 0.0021,
         "weight": 0.4,
-        "contribution": 0.0007
+        "contribution": 0.0008
       }
     ],
     "confidence": "low",
     "measurement_coverage": {
-      "jobs_measured": 10,
+      "jobs_measured": 5,
       "jobs_excluded": 0,
       "jobs_measured_pct": 100.0,
-      "cpu_hours_measured_pct": 10.25,
-      "memory_measured_pct": 0.02
+      "cpu_hours_measured_pct": 10.52,
+      "memory_measured_pct": 0.01
     },
-    "percentile": 16.7
+    "percentile": 14.7
   },
   "public_user_id": "usr_90807814c46c",
   "display_pseudonym": "Jade Hawk",
