@@ -1,6 +1,6 @@
 {
   "schema_version": "analytics-v1",
-  "generated_at": "2026-12-27T00:17:39Z",
+  "generated_at": "2026-12-28T00:14:37Z",
   "all_time_summary": {
     "jobs": 878,
     "completed_jobs": 521,
@@ -133,35 +133,35 @@
       ]
     },
     "180d": {
-      "jobs": 676,
-      "completed_jobs": 370,
-      "failed_jobs": 306,
-      "cpu_hours_allocated": 44288.113611,
+      "jobs": 673,
+      "completed_jobs": 369,
+      "failed_jobs": 304,
+      "cpu_hours_allocated": 44288.021944,
       "measured_cpu_hours": 703.373889,
-      "avg_cpu_efficiency": 0.10936,
-      "jobs_with_measured_cpu": 399,
-      "requested_mem_gb_hours": 583272.070833,
-      "measured_mem_gb_max_sum": 20.122499,
-      "avg_memory_efficiency": 0.000526,
-      "jobs_with_measured_memory": 482,
-      "estimated_cost_dkk": 9478.172708,
-      "underutilized_cost_dkk": 9294.11819,
+      "avg_cpu_efficiency": 0.109911,
+      "jobs_with_measured_cpu": 397,
+      "requested_mem_gb_hours": 583262.959722,
+      "measured_mem_gb_max_sum": 20.117189,
+      "avg_memory_efficiency": 0.000528,
+      "jobs_with_measured_memory": 480,
+      "estimated_cost_dkk": 9478.024653,
+      "underutilized_cost_dkk": 9293.970135,
       "gpu_hours": 0.0,
-      "cpu_cost_dkk": 2878.727385,
-      "mem_cost_dkk": 9478.171151,
+      "cpu_cost_dkk": 2878.721426,
+      "mem_cost_dkk": 9478.023095,
       "gpu_cost_dkk": 0.0,
       "cost_bearer": "memory",
-      "cost_bearer_cost_dkk": 9478.171151,
-      "cost_bearer_efficiency": 0.000526,
-      "cost_bearer_waste_dkk": 9294.11819,
+      "cost_bearer_cost_dkk": 9478.023095,
+      "cost_bearer_efficiency": 0.000528,
+      "cost_bearer_waste_dkk": 9293.970135,
       "leaf_index": 7,
       "leaf_index_components": [
         {
           "id": "cpu",
           "label": "CPU efficiency",
-          "value": 0.1094,
+          "value": 0.1099,
           "weight": 0.6,
-          "contribution": 0.0656
+          "contribution": 0.0659
         },
         {
           "id": "memory",
@@ -933,8 +933,8 @@
       "suggestion": "Review CPU requests for recent jobs and reduce cores where wall time is not improving.",
       "confidence": "medium",
       "evidence": {
-        "avg_cpu_efficiency": 0.10936,
-        "jobs_with_measured_cpu": 399
+        "avg_cpu_efficiency": 0.109911,
+        "jobs_with_measured_cpu": 397
       }
     },
     {
@@ -944,8 +944,8 @@
       "suggestion": "Use observed MaxRSS as a guide for smaller future memory requests, leaving a safety margin.",
       "confidence": "medium",
       "evidence": {
-        "avg_memory_efficiency": 0.000526,
-        "jobs_with_measured_memory": 482
+        "avg_memory_efficiency": 0.000528,
+        "jobs_with_measured_memory": 480
       }
     }
   ],
@@ -1149,9 +1149,9 @@
       {
         "id": "cpu",
         "label": "CPU efficiency",
-        "value": 0.1094,
+        "value": 0.1099,
         "weight": 0.6,
-        "contribution": 0.0656
+        "contribution": 0.0659
       },
       {
         "id": "memory",
@@ -1163,13 +1163,13 @@
     ],
     "confidence": "very_low",
     "measurement_coverage": {
-      "jobs_measured": 482,
-      "jobs_excluded": 194,
-      "jobs_measured_pct": 71.3,
+      "jobs_measured": 480,
+      "jobs_excluded": 193,
+      "jobs_measured_pct": 71.32,
       "cpu_hours_measured_pct": 1.59,
       "memory_measured_pct": 0.0
     },
-    "percentile": 23.7
+    "percentile": 24.4
   },
   "public_user_id": "usr_8d947cf728d7",
   "display_pseudonym": "Granite Quartz",
@@ -1184,10 +1184,10 @@
   "peer_comparisons": [
     {
       "display_pseudonym": "Silver Condor",
-      "avg_cpu_efficiency": 0.07021817569302957,
-      "avg_memory_efficiency": 0.017174506337387756,
-      "underutilized_cost_dkk": 4.232807159344024,
-      "percentile_position": 15.4
+      "avg_cpu_efficiency": 0.10736831151304951,
+      "avg_memory_efficiency": 0.021396864863003,
+      "underutilized_cost_dkk": 2.729354364853104,
+      "percentile_position": 11.1
     },
     {
       "display_pseudonym": "Polar Badger",
