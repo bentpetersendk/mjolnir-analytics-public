@@ -1,6 +1,6 @@
 {
   "schema_version": "analytics-v1",
-  "generated_at": "2026-12-31T00:15:06Z",
+  "generated_at": "2027-01-01T00:13:43Z",
   "all_time_summary": {
     "jobs": 878,
     "completed_jobs": 521,
@@ -133,35 +133,35 @@
       ]
     },
     "180d": {
-      "jobs": 673,
-      "completed_jobs": 369,
+      "jobs": 672,
+      "completed_jobs": 368,
       "failed_jobs": 304,
-      "cpu_hours_allocated": 44288.021944,
-      "measured_cpu_hours": 703.373889,
-      "avg_cpu_efficiency": 0.109911,
-      "jobs_with_measured_cpu": 397,
-      "requested_mem_gb_hours": 583262.959722,
-      "measured_mem_gb_max_sum": 20.117189,
-      "avg_memory_efficiency": 0.000528,
-      "jobs_with_measured_memory": 480,
-      "estimated_cost_dkk": 9478.024653,
-      "underutilized_cost_dkk": 9293.970135,
+      "cpu_hours_allocated": 43539.360833,
+      "measured_cpu_hours": 554.921389,
+      "avg_cpu_efficiency": 0.109687,
+      "jobs_with_measured_cpu": 396,
+      "requested_mem_gb_hours": 523370.070833,
+      "measured_mem_gb_max_sum": 20.112444,
+      "avg_memory_efficiency": 0.000529,
+      "jobs_with_measured_memory": 479,
+      "estimated_cost_dkk": 8504.765208,
+      "underutilized_cost_dkk": 8320.716464,
       "gpu_hours": 0.0,
-      "cpu_cost_dkk": 2878.721426,
-      "mem_cost_dkk": 9478.023095,
+      "cpu_cost_dkk": 2830.058454,
+      "mem_cost_dkk": 8504.763651,
       "gpu_cost_dkk": 0.0,
       "cost_bearer": "memory",
-      "cost_bearer_cost_dkk": 9478.023095,
-      "cost_bearer_efficiency": 0.000528,
-      "cost_bearer_waste_dkk": 9293.970135,
+      "cost_bearer_cost_dkk": 8504.763651,
+      "cost_bearer_efficiency": 0.000529,
+      "cost_bearer_waste_dkk": 8320.716464,
       "leaf_index": 7,
       "leaf_index_components": [
         {
           "id": "cpu",
           "label": "CPU efficiency",
-          "value": 0.1099,
+          "value": 0.1097,
           "weight": 0.6,
-          "contribution": 0.0659
+          "contribution": 0.0658
         },
         {
           "id": "memory",
@@ -933,8 +933,8 @@
       "suggestion": "Review CPU requests for recent jobs and reduce cores where wall time is not improving.",
       "confidence": "medium",
       "evidence": {
-        "avg_cpu_efficiency": 0.109911,
-        "jobs_with_measured_cpu": 397
+        "avg_cpu_efficiency": 0.109687,
+        "jobs_with_measured_cpu": 396
       }
     },
     {
@@ -944,8 +944,8 @@
       "suggestion": "Use observed MaxRSS as a guide for smaller future memory requests, leaving a safety margin.",
       "confidence": "medium",
       "evidence": {
-        "avg_memory_efficiency": 0.000528,
-        "jobs_with_measured_memory": 480
+        "avg_memory_efficiency": 0.000529,
+        "jobs_with_measured_memory": 479
       }
     }
   ],
@@ -1149,9 +1149,9 @@
       {
         "id": "cpu",
         "label": "CPU efficiency",
-        "value": 0.1099,
+        "value": 0.1097,
         "weight": 0.6,
-        "contribution": 0.0659
+        "contribution": 0.0658
       },
       {
         "id": "memory",
@@ -1163,13 +1163,13 @@
     ],
     "confidence": "very_low",
     "measurement_coverage": {
-      "jobs_measured": 480,
+      "jobs_measured": 479,
       "jobs_excluded": 193,
-      "jobs_measured_pct": 71.32,
-      "cpu_hours_measured_pct": 1.59,
+      "jobs_measured_pct": 71.28,
+      "cpu_hours_measured_pct": 1.27,
       "memory_measured_pct": 0.0
     },
-    "percentile": 24.8
+    "percentile": 24.2
   },
   "public_user_id": "usr_8d947cf728d7",
   "display_pseudonym": "Granite Quartz",
@@ -1187,14 +1187,14 @@
       "avg_cpu_efficiency": 0.0,
       "avg_memory_efficiency": 0.03278613090515137,
       "underutilized_cost_dkk": 1.573730849410097,
-      "percentile_position": 8.5
+      "percentile_position": 7.7
     },
     {
       "display_pseudonym": "Polar Badger",
       "avg_cpu_efficiency": 0.08557794991890527,
       "avg_memory_efficiency": 0.0002037750350104438,
       "underutilized_cost_dkk": 6.32843837159839,
-      "percentile_position": 16.2
+      "percentile_position": 15.4
     },
     {
       "display_pseudonym": "Emerald Falcon",
